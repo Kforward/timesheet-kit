@@ -1,3 +1,5 @@
+<img src="assets/icon-64.png" alt="" width="64" height="64" align="left">
+
 # 工时表助手 · Timesheet Kit
 
 从项目目录生成 Excel 工时表，分别列出研发任务与测试任务。目前支持蓝湖 Axure 原型。

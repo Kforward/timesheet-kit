@@ -69,3 +69,17 @@ test("发布脚本能加载，安装文件与更新头一致", () => {
   vm.runInNewContext(code, { GM_registerMenuCommand: (label, fn) => { command = fn; } });
   assert.equal(typeof command, "function");
 });
+
+test("脚本头内嵌两种尺寸的 PNG 图标", () => {
+  const meta = readFileSync("dist/timesheet-kit.meta.js", "utf8");
+  for (const [key, size] of [["icon", 32], ["icon64", 64]]) {
+    const line = meta.split("\n").find(row => row.startsWith("// @" + key + " "));
+    assert.ok(line, "缺少 @" + key);
+    const [, data] = line.match(/data:image\/png;base64,([A-Za-z0-9+/=]+)$/);
+    const png = Buffer.from(data, "base64");
+    assert.deepEqual(png, readFileSync(`assets/icon-${size}.png`));
+    assert.equal(png.subarray(0, 8).toString("hex"), "89504e470d0a1a0a");
+    assert.equal(png.readUInt32BE(16), size);
+    assert.equal(png.readUInt32BE(20), size);
+  }
+});

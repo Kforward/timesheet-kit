@@ -1,6 +1,6 @@
 {
   "name": "timesheet-kit",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "工时表助手，按项目目录导出研发和测试 Excel 工时表",
   "private": true,
   "type": "module",

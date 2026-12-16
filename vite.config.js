@@ -7,6 +7,8 @@ const repo = "Kforward/timesheet-kit";
 const home = "https://github.com/" + repo;
 const raw = "https://raw.githubusercontent.com/" + repo + "/main/dist/" + name;
 const matches = [...new Set(adapters.flatMap(adapter => adapter.matches))];
+// 随脚本分发图标，避免安装后依赖外部图片服务。
+const icon = size => "data:image/png;base64," + readFileSync(`assets/icon-${size}.png`, "base64");
 const header = [
   "// ==UserScript==",
   "// @name         工时表助手",
@@ -14,6 +16,8 @@ const header = [
   "// @version      " + version,
   "// @description  从项目目录生成研发和测试 Excel 工时表，支持蓝湖 Axure、多目录选择和文件名编辑。",
   "// @author       Kforward",
+  "// @icon         " + icon(32),
+  "// @icon64       " + icon(64),
   "// @homepageURL  " + home,
   "// @supportURL   " + home + "/issues",
   "// @updateURL    " + raw + ".meta.js",
