@@ -2,7 +2,7 @@
 
 从项目目录生成 Excel 工时表，分别列出研发任务与测试任务。目前支持蓝湖 Axure 原型。
 
-[安装用户脚本](https://raw.githubusercontent.com/Kforward/timesheet-kit/main/dist/timesheet-kit.user.js) · [反馈问题](https://github.com/Kforward/timesheet-kit/issues) · [更新记录](CHANGELOG.md)
+[Greasy Fork 安装页](https://greasyfork.org/zh-CN/scripts/611140-工时表助手) · [GitHub 直接安装](https://raw.githubusercontent.com/Kforward/timesheet-kit/main/dist/timesheet-kit.user.js) · [反馈问题](https://github.com/Kforward/timesheet-kit/issues) · [更新记录](CHANGELOG.md)
 
 ## 如何使用
 
@@ -46,6 +46,6 @@
 - `pnpm release minor` 发布功能版本。
 - `pnpm release major` 发布不兼容版本。
 
-命令会更新 package.json、构建、测试、提交 dist 和版本文件，打标签并将 main 与标签原子推送到 origin。需要相应仓库的推送权限。GitHub Actions 会重新验证构建产物。仅开发时请用 dev 或 check。若已在 Greasy Fork 配置同步，确认其同步源始终指向 main 分支的完整 .user.js 文件。不要填写 .meta.js 或固定提交地址。
+命令会更新 package.json、构建、测试、提交 dist 和版本文件，打标签并将 main 与标签原子推送到 origin。需要相应仓库的推送权限。GitHub Actions 会重新验证构建产物。仅开发时请用 dev 或 check。Greasy Fork 会定期检查更新。请确保同步源始终指向 main 分支的完整 .user.js 文件。不要填写 .meta.js 或固定提交地址。
 
 自行分发前请修改 vite.config.js 中的仓库、作者和更新来源，避免订阅到上游版本。
