@@ -1,16 +1,16 @@
 <img src="assets/icon-64.png" alt="" width="64" height="64" align="left">
 
-# 工时表助手 · Timesheet Kit
+# Timesheet Kit
 
 从项目目录生成 Excel 工时表，分别列出研发任务与测试任务。目前支持蓝湖 Axure 原型。
 
-[Greasy Fork 安装页](https://greasyfork.org/zh-CN/scripts/611140-工时表助手) · [GitHub 直接安装](https://raw.githubusercontent.com/Kforward/timesheet-kit/main/dist/timesheet-kit.user.js) · [反馈问题](https://github.com/Kforward/timesheet-kit/issues) · [更新记录](CHANGELOG.md)
+[Greasy Fork 安装页](https://greasyfork.org/zh-CN/scripts/611140-timesheet-kit) · [GitHub 直接安装](https://raw.githubusercontent.com/Kforward/timesheet-kit/main/dist/timesheet-kit.user.js) · [反馈问题](https://github.com/Kforward/timesheet-kit/issues) · [更新记录](CHANGELOG.md)
 
 ## 安装说明
 
-首次使用需要先安装浏览器扩展 **篡改猴（Tampermonkey，俗称油猴）**，再通过它安装 **工时表助手**。已安装油猴的用户可以直接从第 2 步开始。
+首次使用需要先安装浏览器扩展 **篡改猴（Tampermonkey，俗称油猴）**，再通过它安装 **Timesheet Kit**。已安装油猴的用户可以直接从第 2 步开始。
 
-> **旧版用户** 请先在油猴管理面板中停用「蓝湖 Axure 工时表导出」，再安装新版，避免出现两个导出菜单。
+> **旧版用户** 从 v1.4.2 起，「工时表助手」更名为 Timesheet Kit。请先在油猴管理面板中检查更新。若仍显示旧名称，请从下方链接安装新版。若同时看到多个版本，只保留 Timesheet Kit 启用，停用「工时表助手」或「蓝湖 Axure 工时表导出」，避免菜单重复。
 
 ### 1. 安装油猴扩展
 
@@ -30,10 +30,10 @@
 - Edge 使用 `edge://extensions/`
 - Chrome 使用 `chrome://extensions/`
 
-### 3. 安装工时表助手
+### 3. 安装 Timesheet Kit
 
-1. 打开 [Greasy Fork 上的工时表助手](https://greasyfork.org/zh-CN/scripts/611140-工时表助手)，点击绿色的「安装此脚本」。
-2. 在油猴确认页核对脚本名称「工时表助手」和作者 `Kforward`，点击「安装」。
+1. 打开 [Greasy Fork 上的 Timesheet Kit](https://greasyfork.org/zh-CN/scripts/611140-timesheet-kit)，点击绿色的「安装此脚本」。
+2. 在油猴确认页核对脚本名称「Timesheet Kit」和作者 `Kforward`，点击「安装」。
 3. 回到蓝湖原型页面，按 **F5** 刷新。点击浏览器工具栏中的油猴图标，看到 **导出 Excel 工时表** 即表示脚本已生效。
 
 若 Greasy Fork 无法访问，可通过 [GitHub 备用地址](https://raw.githubusercontent.com/Kforward/timesheet-kit/main/dist/timesheet-kit.user.js) 安装。两个来源任选一个即可。
@@ -41,7 +41,7 @@
 ## 如何使用
 
 1. 打开蓝湖 **Axure 原型**，显示左侧「页面」目录，清空目录搜索，展开需要导出的目录。
-2. 点击浏览器工具栏的油猴图标，在「工时表助手」下选择 **导出 Excel 工时表**。
+2. 点击浏览器工具栏的油猴图标，在「Timesheet Kit」下选择 **导出 Excel 工时表**。
 3. 勾选一个或多个顶层目录，核对页数。脚本会跳过概述，默认不勾选草稿。
 4. 确认或修改文件名。脚本会尝试识别项目版本号，例如 `示例项目_v1.6.0_工时表.xlsx`。如需撤销修改，点击「恢复默认名称」。
 5. 点击 **确认导出**，或在文件名输入框中按回车下载。按 Esc 可取消。
@@ -58,7 +58,7 @@
 
 **找不到导出菜单怎么办？**
 
-确认当前打开的是蓝湖 Axure 原型，油猴扩展和「工时表助手」均已启用。检查用户脚本权限后刷新页面，再从浏览器工具栏打开油猴菜单。
+确认当前打开的是蓝湖 Axure 原型，油猴扩展和「Timesheet Kit」均已启用。检查用户脚本权限后刷新页面，再从浏览器工具栏打开油猴菜单。
 
 **提示目录未加载完整怎么办？**
 
@@ -70,7 +70,7 @@
 
 **需要注册或付费吗？**
 
-工时表助手免费使用，无需额外注册账号。查看项目仍需具备相应的蓝湖访问权限。
+Timesheet Kit 免费使用，无需额外注册账号。查看项目仍需具备相应的蓝湖访问权限。
 
 **项目数据会上传吗？**
 

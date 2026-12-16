@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         工时表助手
+// @name         Timesheet Kit
 // @namespace    https://github.com/Kforward/timesheet-kit
-// @version      1.4.1
+// @version      1.4.2
 // @description  从项目目录生成研发和测试 Excel 工时表，支持蓝湖 Axure、多目录选择和文件名编辑。
 // @author       Kforward
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAABC1BMVEUBe4gAWGsBxsIBfooBqqwBY3gAU2sDqq0Cwr8CvLoBtLQCrK4CpqoBo6cCnaMCmJ8ClZwBhpMBb4IAl54CxcECjZYBvbsCg48CeIkCfIwCc4UEi5cBaYBOq7OPzNCq1NiXyc5vqbMWipYBa34AP1bZ6Ov+/v7t9PV3tr662NwomKEsjptQl6QSd4gBZHsyrrLJ298NanwDY3dHt7vH3+Lm8PKLs7wBWm8ASmPj7e8BbYL1+Pgndod8vcNdl6QBUmcBXHQdnaQBVGvJ5Oa84OICk50ATGaWvcUARFsAQ1pNiJgAP1c8d4gBTGMARl0BWXJlkZ4AQ1oBVWoXW3EBcYcAQFkAQFgCw8ACl6Bk7INDAAAAV3RSTlMAOFySnKpG0/79/Pz8/Pz8/PzOCK78+fv8/Pz9p/39/f39/Px8/f39/f39/Pz8/Pz9/Pz9/f39+7L9/P38/f37/Pz8/f3U/P38/P37/fyp/f2PqP33/cfO1shvAAACdElEQVQ4y1WTfV+aUBzFMadOS0VN5eJEFLlEFhpLCXRCtEw0slYt3/8r2bkXetjxP7/n93Q+XEHgyhxks9lv78rlctmDjPCpfOF7sVgslUqHh0dH5XKlUq2KYq2eT3Hj+C2hYKB7EWo2a1A2MRy/lVotXl3m1SlvtyXCHQf/8X2VYc6JJEuY0igUW7w/H864KHY6nMNQR4NiqfWFV0UwQNIGhzLCj3T7dPlmp6v0emp/IDODpg2FQvGDY/9mV6dcxonMuJYTCsBsAJ/fVCk1u6ejM9Wg5rmmWRY3pMdj9x7Vx0Q7UTVt0KOTC8tmhsPy+CdXd6zQy4HUli6n6G6pdObY9pVQOBrTDxkjqU1k05U9T7vQ5wuHGcrjeYrn9JfcJswArjlL2vcD1mF/zXWKsSMJ8Wimy9azL+am77AOFfGnqiiKqkx1wo+fuLZt2baju2EIQ0W8NtIZN4x751NqLsLADidTbsCFys1v0zR7hsvS9awzk85ntuO4Nz4Mt3uxifhr2F6lIw/pWYEzmlBztaB3a2ZA/LXBpavjR1VLZuvZYdjvRzO6ifzEQLrvQWwCDzwIHH97TydxHD8Itx18W6R7AvXvqItsuCFeuPQ+iteJAfM9dvquT6fLIPRXcbg06OM2XsNQh4EQwvfXdvhfny2XM50aG/Bo/ST8QT3PB/Gix+KOB2/Mnll9tB4K+doXjvhWz5vl4/3zFvMjKCM06in3wIPdbuczsmbl0BU++yF5SeutINiFkI/zEh7x95eTXpL+qAderVK+3UbD5Gnl0IDFw7i/+ix/HX483rqXDHjvwByvf7+870b+CU/+6lMPD08p/gcluJRHdGgPmgAAAABJRU5ErkJggg==

@@ -11,7 +11,7 @@ const matches = [...new Set(adapters.flatMap(adapter => adapter.matches))];
 const icon = size => "data:image/png;base64," + readFileSync(`assets/icon-${size}.png`, "base64");
 const header = [
   "// ==UserScript==",
-  "// @name         工时表助手",
+  "// @name         Timesheet Kit",
   "// @namespace    " + home,
   "// @version      " + version,
   "// @description  从项目目录生成研发和测试 Excel 工时表，支持蓝湖 Axure、多目录选择和文件名编辑。",

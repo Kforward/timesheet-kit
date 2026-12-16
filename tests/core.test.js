@@ -61,6 +61,7 @@ test("发布脚本能加载，安装文件与更新头一致", () => {
   const meta = read("dist/timesheet-kit.meta.js");
   const code = read("dist/timesheet-kit.user.js");
   assert.ok(code.startsWith(meta));
+  assert.match(meta, /^\/\/ @name[ \t]+Timesheet Kit$/m);
   assert.equal(meta.match(/@version\s+(\S+)/)[1], JSON.parse(read("package.json")).version);
   for (const adapter of adapters) for (const match of adapter.matches) assert.ok(meta.includes(match));
   assert.match(meta, /@updateURL\s+https:.*\/timesheet-kit\.meta\.js/);
