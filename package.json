@@ -1,0 +1,21 @@
+{
+  "name": "timesheet-kit",
+  "version": "1.4.0",
+  "description": "工时表助手，按项目目录导出研发和测试 Excel 工时表",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=20.19.0 <21 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "test": "node --test",
+    "check": "pnpm build && pnpm test",
+    "release": "node scripts/release.js"
+  },
+  "devDependencies": {
+    "vite": "8.4.4"
+  }
+}
